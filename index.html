@@ -17,8 +17,8 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
 
-  <script type="module" crossorigin src="./assets/index-BxeiXbad.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Py_C3HQn.css">
+  <script type="module" crossorigin src="./assets/index-CjKEQSFz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dj6on0ac.css">
 </head>
 <body>
 
@@ -49,6 +49,16 @@
             </div>
         </div>
 
+        <button id="music-btn" class="music-toggle" type="button"
+                aria-pressed="false" aria-label="播放背景音乐"
+                title="背景音乐：My Love Mine All Mine">
+            <span class="music-icon" aria-hidden="true">
+                <svg class="music-play" viewBox="0 0 24 24"><path d="M8 6.2 18 12 8 17.8Z"/></svg>
+                <svg class="music-pause" viewBox="0 0 24 24"><path d="M8 6.2h3v11.6H8zM13 6.2h3v11.6h-3z"/></svg>
+            </span>
+            <span class="music-label">音乐</span>
+        </button>
+
     </div>
 
     <div id="letter-overlay" class="letter-overlay" hidden>
@@ -76,6 +86,8 @@
     <noscript>
         <div class="noscript">这个 3D 场景需要启用 JavaScript 和 WebGL。</div>
     </noscript>
+
+    <audio id="bgm" src="./music/my-love-mine-all-mine.mp3" preload="auto" loop></audio>
 
 </body>
 </html>
