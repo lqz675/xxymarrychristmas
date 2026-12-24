@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Merry Christmas · 银极光回忆树</title>
+    <meta name="description" content="一棵银白色粒子圣诞树，极光、冰湖与挂在树上的回忆相框。点击照片即可打开查看，支持旋转与缩放。Three.js，纯前端，依赖全部本地打包。">
+    <meta name="theme-color" content="#040a18">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Merry Christmas · 银极光回忆树">
+    <meta property="og:description" content="银白粒子、极光雪原与挂在树上的回忆。点击照片即可打开，手机和桌面都能流畅查看。">
+    <meta property="og:image" content="./assets/og-image-BDLRfOiE.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+  <script type="module" crossorigin src="./assets/index-BxeiXbad.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Py_C3HQn.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-stars" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="spinner"></div>
+        <div class="loader-text">Loading Memories</div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="ui-layer">
+        <header class="hero">
+            <div class="hero-kicker"><span></span>谨以此树 献给我亲爱的你<span></span></div>
+            <h1>Merry Christmas</h1>
+            <p class="hero-sub">小滢圣诞节快乐</p>
+            <p class="hero-dedication">靠近你就靠近了幸福</p>
+        </header>
+
+        <div class="controls-wrapper">
+            <p class="hint-text">拖拽旋转 · 滚轮 / 双指缩放 · 点击照片 / 书信打开</p>
+        </div>
+
+        <div id="focus-bar" hidden>
+            <div class="focus-meta">
+                <span class="focus-kicker">点击空白处关闭</span>
+                <strong id="focus-caption">回忆 · 01</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="letter-overlay" class="letter-overlay" hidden>
+        <article id="letter-paper" class="letter-paper" role="dialog"
+                 aria-modal="true" aria-labelledby="letter-title"
+                 aria-describedby="letter-dismiss" tabindex="-1">
+            <header class="letter-head">
+                <h2 id="letter-title" class="letter-to">To 邢雪滢</h2>
+            </header>
+            <div class="letter-body">
+                <p>圣诞节快乐呀，真的好想你，好想马上见到你呀。</p>
+                <p>我昨天晚上梦到我们一起出去玩了，我又想起了暑假我们在一起的时候，真的好开心好幸福呀，我们一起去玩了好多好玩的，吃了好多好吃的。</p>
+                <p>应该还有一个月我们就可以见面啦，好激动。</p>
+                <p>我们到时候正好也到了吃火锅的季节，等回去了，我们一起去吃火锅，吃哈根达斯嘻嘻。</p>
+                <p>好想你，圣诞节快乐，小滢，爱你，mua</p>
+            </div>
+            <footer class="letter-signature">
+                <p>最爱你的</p>
+                <p class="letter-name">刘庆喆</p>
+            </footer>
+        </article>
+        <p class="letter-dismiss" id="letter-dismiss">点击空白处关闭</p>
+    </div>
+
+    <noscript>
+        <div class="noscript">这个 3D 场景需要启用 JavaScript 和 WebGL。</div>
+    </noscript>
+
+</body>
+</html>
